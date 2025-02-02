@@ -1,0 +1,10 @@
+DROP TABLE IF EXISTS Players;
+
+CREATE TABLE IF NOT EXISTS Players (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    players INT NOT NULL,
+    server_online BOOLEAN NOT NULL,
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE INDEX IF NOT EXISTS idx_created_at ON Players (created_at);
