@@ -173,3 +173,4 @@ dist
 players-export.sql
 data/
 wrangler.local.toml
+wrangler.production.*.toml

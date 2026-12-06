@@ -2,6 +2,7 @@ import handler from '../src/index';
 import api from '../src/api';
 
 jest.mock('../src/api.ts', () => ({
+	__esModule: true,
 	default: {
 		fetchApi: jest.fn(),
 	},
