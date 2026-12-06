@@ -170,3 +170,6 @@ dist
 
 .dev.vars
 .wrangler/
+players-export.sql
+data/
+wrangler.local.toml

@@ -7,6 +7,7 @@
     "dev": "wrangler dev --test-scheduled",
     "start": "wrangler dev --test-scheduled",
     "cf-typegen": "wrangler types",
+    "graph:players": "node --env-file-if-exists=.env scripts/download-players.mjs && node scripts/graph-players.mjs",
     "test": "jest --ci"
   },
   "devDependencies": {
